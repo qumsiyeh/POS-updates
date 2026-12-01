@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.1/PhoenixPOS-Setup-2.0.1.exe",
-  "sha256": "fa9f0764fe35eaa091592edd3d2fbb24e297df6ea736556d2843625c6bb52892",
-  "size": 26915596,
-  "notes": "PhoenixPOS 2.0.1: إصلاحات وتحسينات / fixes and improvements",
+  "version": "2.0.2",
+  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.2/PhoenixPOS-Setup-2.0.2.exe",
+  "sha256": "2414979df51c7559d972253c46e442a7b473786866b2312bc6d76c7d1dbfce21",
+  "size": 19010704,
+  "notes": "PhoenixPOS 2.0.2: إصلاحات وتحسينات / fixes and improvements",
   "variant": "main"
 }
