@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
-  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.2/PhoenixPOS-Setup-2.0.2-fallback-system-ucrt.exe",
-  "sha256": "a383aa35aecbe981b2969db4eb0f9bac7ae4ba0e44a7f7959da96ba1dd8177ea",
-  "size": 18503909,
-  "notes": "PhoenixPOS 2.0.2: إصلاحات وتحسينات / fixes and improvements",
+  "version": "2.0.5",
+  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.5/PhoenixPOS-Setup-2.0.5-fallback-system-ucrt.exe",
+  "sha256": "5af4b63aabc34ad9bf7801bf5673f22f06d9df215a5bb805045a7f2ea5ee368a",
+  "size": 18532256,
+  "notes": "PhoenixPOS 2.0.5: إصلاحات وتحسينات / fixes and improvements",
   "variant": "system-ucrt"
 }
