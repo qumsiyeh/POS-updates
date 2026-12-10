@@ -1,8 +1,8 @@
 {
-  "version": "2.0.6",
-  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.6/PhoenixPOS-Setup-2.0.6-fallback-pyinstaller5.exe",
-  "sha256": "bdd27b7b51930a53f74cdab7f2a38acbc4d7fb784927bfbc992168182a1454ec",
-  "size": 20102154,
-  "notes": "PhoenixPOS 2.0.6: إصلاحات وتحسينات / fixes and improvements",
+  "version": "2.0.7",
+  "url": "https://github.com/qumsiyeh/POS-updates/releases/download/v2.0.7/PhoenixPOS-Setup-2.0.7-fallback-pyinstaller5.exe",
+  "sha256": "f91f5d417af592c09a94ef575835118ae5459e2976098dbe7e089c288986184d",
+  "size": 20110521,
+  "notes": "PhoenixPOS 2.0.7: إصلاحات وتحسينات / fixes and improvements",
   "variant": "pyinstaller5"
 }
